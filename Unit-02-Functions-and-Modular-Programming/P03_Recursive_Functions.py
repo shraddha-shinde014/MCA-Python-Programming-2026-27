@@ -1,0 +1,24 @@
+def factorial(n):
+    if n == 0 or n == 1:
+        return 1
+    else:
+        return n * factorial(n - 1)
+
+
+def fibonacci(n):
+    if n <= 1:
+        return n
+    else:
+        return fibonacci(n - 1) + fibonacci(n - 2)
+
+
+num = int(input("Enter number for factorial: "))
+
+print("Factorial:", factorial(num))
+
+terms = int(input("Enter Fibonacci terms: "))
+
+print("Fibonacci Series:")
+
+for i in range(terms):
+    print(fibonacci(i), end=" ")
